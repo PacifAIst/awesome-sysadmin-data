@@ -1,0 +1,13 @@
+name: PostQPN
+website_url: https://postqpn.com
+source_code_url: https://github.com/pacifaist/postqpn
+description: VPN server with post-quantum rekeying every two minutes, built to keep legitimate sites reachable when third-party blocks cause collateral outages.
+licenses:
+  - MIT
+platforms:
+  - Windows
+  - Linux
+  - macOS
+  - Android
+tags:
+  - VPN
